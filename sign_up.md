@@ -1,6 +1,5 @@
-[200~1. Registration new user allows with three required fields
+1. Registration new user allows with three required fields
 2. Username should not be empty
 3. "@" key is obligatory to enter
 4. Unique password is chosen for new registration
-5. Redirection to Sign in page~
-E0F
+5. Redirection to Sign in page
